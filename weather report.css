@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+p {
+    margin: 0px;
+}
+
+.bg-container {
+    background-image: linear-gradient(to bottom, #b96fa1, #5a3f8c);
+    padding: 18px;
+}
+
+.text-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.city-name {
+    color: #ffffff;
+    font-family: "Roboto";
+}
+
+.climate {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.humidity {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 400;
+    padding-top: 9px;
+}
+
+.image {
+    width: 250px;
+}
+
+.card-container {
+    background-color: #e9e9e930;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 18px;
+}
+
+.day {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-weight: 300;
+}
+
+.degree {
+    font-family: "Roboto";
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.degree-lowest {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-weight: 400;
+}
+
+.weather-condition {
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.horizontal-line {
+    color: #ffffff;
+    width: 100%;
+}
+
+.card-text-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media(min-width: 900px) {
+
+    .bg-container {
+        height: 100vh;
+    }
+
+    .horizontal-line {
+        display: none;
+    }
+
+    .card-text-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+
+    .text-container {
+        justify-content: flex-start;
+    }
+
+    .image {
+        margin-left: 20px;
+    }
+
+    .card-container {
+        background-color: transparent;
+        display: flex;
+        justify-content: space-between;
+        height: 100vh;
+    }
+}
